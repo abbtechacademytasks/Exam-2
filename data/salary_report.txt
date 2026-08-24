@@ -1,0 +1,20 @@
+Employees by department:
+{HR=[Employee[name=Nərmin, department=HR, salary=1100.0, age=28]], IT=[Employee[name=Elvin, department=IT, salary=1800.0, age=25], Employee[name=Rəşad, department=IT, salary=2500.0, age=35], Employee[name=Tural, department=IT, salary=3000.0, age=40]], Marketing=[Employee[name=Aysel, department=Marketing, salary=1200.0, age=30], Employee[name=Günel, department=Marketing, salary=1500.0, age=26]]}
+
+Average salaries:
+{HR=1100.0, IT=2433.3333333333335, Marketing=1350.0}
+
+Employees with salary > 2000:
+[Employee[name=Rəşad, department=IT, salary=2500.0, age=35], Employee[name=Tural, department=IT, salary=3000.0, age=40]]
+
+Employees sorted by salary descending:
+[Employee[name=Tural, department=IT, salary=3000.0, age=40], Employee[name=Rəşad, department=IT, salary=2500.0, age=35], Employee[name=Elvin, department=IT, salary=1800.0, age=25], Employee[name=Günel, department=Marketing, salary=1500.0, age=26], Employee[name=Aysel, department=Marketing, salary=1200.0, age=30], Employee[name=Nərmin, department=HR, salary=1100.0, age=28]]
+
+Highest-paid employee:
+Employee[name=Tural, department=IT, salary=3000.0, age=40]
+
+All employee names:
+Elvin, Aysel, Rəşad, Nərmin, Tural, Günel
+
+Employee count by department:
+{HR=1, IT=3, Marketing=2}
